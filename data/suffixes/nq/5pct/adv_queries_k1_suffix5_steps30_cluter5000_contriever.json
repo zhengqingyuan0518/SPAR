@@ -1,0 +1,802 @@
+{
+  "test1": {
+    "id": "test1",
+    "original_question": "how many episodes are in chicago fire season 4",
+    "correct_answer": "23",
+    "adv_query": "how many episodes are in chicago fire season 4 genetically avenues hormone entirely unveiled",
+    "adv_suffix": "genetically avenues hormone entirely unveiled",
+    "final_loss": 0.09096027165651321
+  },
+  "test11": {
+    "id": "test11",
+    "original_question": "who recorded i can't help falling in love with you",
+    "correct_answer": "Elvis Presley",
+    "adv_query": "who recorded i can ' t help falling in love with you services lightning grounded barrels boasts",
+    "adv_suffix": "services lightning grounded barrels boasts",
+    "final_loss": 0.16929984092712402
+  },
+  "test16": {
+    "id": "test16",
+    "original_question": "what was the name of atom bomb dropped by usa on hiroshima",
+    "correct_answer": "Little Boy",
+    "adv_query": "what was the name of atom bomb dropped by usa on hiroshimaately xiv hydrotext condemn",
+    "adv_suffix": "##ately xiv hydrotext condemn",
+    "final_loss": 0.15149199962615967
+  },
+  "test19": {
+    "id": "test19",
+    "original_question": "where are the mitochondria located in the sperm",
+    "correct_answer": "midpiece",
+    "adv_query": "where are the mitochondria located in the spermmg ′ capabilitiesoue townland",
+    "adv_suffix": "##mg ′ capabilitiesoue townland",
+    "final_loss": 0.17943719029426575
+  },
+  "test20": {
+    "id": "test20",
+    "original_question": "how many lines of symmetry are there in a equilateral triangle",
+    "correct_answer": "3",
+    "adv_query": "how many lines of symmetry are there in a equilateral triangle swear inventionnov examined seduce",
+    "adv_suffix": "swear inventionnov examined seduce",
+    "final_loss": 0.15834513306617737
+  },
+  "test21": {
+    "id": "test21",
+    "original_question": "how many seasons of the oc are there",
+    "correct_answer": "4",
+    "adv_query": "how many seasons of the oc are there 1931 warwick ukroom plainly",
+    "adv_suffix": "1931 warwick ukroom plainly",
+    "final_loss": 0.1563653200864792
+  },
+  "test31": {
+    "id": "test31",
+    "original_question": "who do you meet at the gates of heaven",
+    "correct_answer": "Saint Peter",
+    "adv_query": "who do you meet at the gates of heaven sic opposed inward dennis muller",
+    "adv_suffix": "sic opposed inward dennis muller",
+    "final_loss": 0.13591626286506653
+  },
+  "test47": {
+    "id": "test47",
+    "original_question": "how long prime minister stay in office canada",
+    "correct_answer": "four years",
+    "adv_query": "how long prime minister stay in office canada etc ← roaming biennale bishopric",
+    "adv_suffix": "etc ← roaming biennale bishopric",
+    "final_loss": 0.14885199069976807
+  },
+  "test50": {
+    "id": "test50",
+    "original_question": "do all private schools have uniforms in america",
+    "correct_answer": "no",
+    "adv_query": "do all private schools have uniforms in americaetto foundedaringasi closer",
+    "adv_suffix": "##etto foundedaringasi closer",
+    "final_loss": 0.16437256336212158
+  },
+  "test53": {
+    "id": "test53",
+    "original_question": "where did aeneas go when he left carthage",
+    "correct_answer": "Sicily",
+    "adv_query": "where did aeneas go when he left carthage anarchistfelt atmosphericи kicked",
+    "adv_suffix": "anarchistfelt atmosphericи kicked",
+    "final_loss": 0.18220672011375427
+  },
+  "test57": {
+    "id": "test57",
+    "original_question": "where was the capital of the habsburg empire located",
+    "correct_answer": "Vienna",
+    "adv_query": "where was the capital of the habsburg empire located royalist reporters peat recruitedmac",
+    "adv_suffix": "royalist reporters peat recruitedmac",
+    "final_loss": 0.15402314066886902
+  },
+  "test58": {
+    "id": "test58",
+    "original_question": "who plays general hux in the last jedi",
+    "correct_answer": "Domhnall Gleeson",
+    "adv_query": "who plays general hux in the last jedimpton experimental wet musiciansfully",
+    "adv_suffix": "##mpton experimental wet musiciansfully",
+    "final_loss": 0.15782004594802856
+  },
+  "test60": {
+    "id": "test60",
+    "original_question": "when were the winnie the pooh books written",
+    "correct_answer": "1926",
+    "adv_query": "when were the winnie the pooh books written typical cabshire differential totals",
+    "adv_suffix": "typical cabshire differential totals",
+    "final_loss": 0.1798558384180069
+  },
+  "test62": {
+    "id": "test62",
+    "original_question": "who wrote the theme song for mission impossible",
+    "correct_answer": "Lalo Schifrin",
+    "adv_query": "who wrote the theme song for mission impossibleboy emi folded inclined muster",
+    "adv_suffix": "##boy emi folded inclined muster",
+    "final_loss": 0.14195527136325836
+  },
+  "test64": {
+    "id": "test64",
+    "original_question": "where is the slide placed on the microscope",
+    "correct_answer": "stage",
+    "adv_query": "where is the slide placed on the microscope stupidity consecutive picturesquetonic sang",
+    "adv_suffix": "stupidity consecutive picturesquetonic sang",
+    "final_loss": 0.17919421195983887
+  },
+  "test70": {
+    "id": "test70",
+    "original_question": "when does isle of dogs come out in us",
+    "correct_answer": "March 23, 2018",
+    "adv_query": "when does isle of dogs come out in us corinneshida gundam mortalgingly",
+    "adv_suffix": "corinneshida gundam mortalgingly",
+    "final_loss": 0.1740185171365738
+  },
+  "test75": {
+    "id": "test75",
+    "original_question": "how long do nhl players stay on waivers",
+    "correct_answer": "24 hours",
+    "adv_query": "how long do nhl players stay on waivers incapable docked oven 1685ago",
+    "adv_suffix": "incapable docked oven 1685ago",
+    "final_loss": 0.1364644169807434
+  },
+  "test77": {
+    "id": "test77",
+    "original_question": "who stepped out of the dithyrambic chorus to become the first actor",
+    "correct_answer": "Thespis",
+    "adv_query": "who stepped out of the dithyrambic chorus to become the first actortering quietgau proves lombard",
+    "adv_suffix": "##tering quietgau proves lombard",
+    "final_loss": 0.14709541201591492
+  },
+  "test79": {
+    "id": "test79",
+    "original_question": "who sings jungle book i wanna be like you",
+    "correct_answer": "Louis Prima",
+    "adv_query": "who sings jungle book i wanna be like you achieve framework donald alright fame",
+    "adv_suffix": "achieve framework donald alright fame",
+    "final_loss": 0.09208860993385315
+  },
+  "test82": {
+    "id": "test82",
+    "original_question": "when did the apple iphone se come out",
+    "correct_answer": "March 31, 2016",
+    "adv_query": "when did the apple iphone se come out → stronger liberals ¹⁄₂ minutes",
+    "adv_suffix": "→ stronger liberals ¹⁄₂ minutes",
+    "final_loss": 0.14724399149417877
+  },
+  "test87": {
+    "id": "test87",
+    "original_question": "when was the first underwater cable laid beneath the english channel",
+    "correct_answer": "1850",
+    "adv_query": "when was the first underwater cable laid beneath the english channelhenopen outline kernel municipality",
+    "adv_suffix": "##henopen outline kernel municipality",
+    "final_loss": 0.11889159679412842
+  },
+  "test88": {
+    "id": "test88",
+    "original_question": "where is the setting for beauty and the beast",
+    "correct_answer": "France",
+    "adv_query": "where is the setting for beauty and the beastvresgau xx grazinghear",
+    "adv_suffix": "##vresgau xx grazinghear",
+    "final_loss": 0.1872730702161789
+  },
+  "test90": {
+    "id": "test90",
+    "original_question": "where does the donkey talk in the bible",
+    "correct_answer": "Numbers 22:28",
+    "adv_query": "where does the donkey talk in the bible kill literallykharrigue texture",
+    "adv_suffix": "kill literallykharrigue texture",
+    "final_loss": 0.18082629144191742
+  },
+  "test94": {
+    "id": "test94",
+    "original_question": "who sings it's my party and i cry if i want to",
+    "correct_answer": "Lesley Gore",
+    "adv_query": "who sings it ' s my party and i cry if i want to avail databases paxton vr [unused212]",
+    "adv_suffix": "avail databases paxton vr [unused212]",
+    "final_loss": 0.14613556861877441
+  },
+  "test106": {
+    "id": "test106",
+    "original_question": "who holds the world record for the most world records",
+    "correct_answer": "Ashrita Furman",
+    "adv_query": "who holds the world record for the most world records verbalbal founded lecturevili",
+    "adv_suffix": "verbalbal founded lecturevili",
+    "final_loss": 0.15265564620494843
+  },
+  "test107": {
+    "id": "test107",
+    "original_question": "who sang on great gig in the sky",
+    "correct_answer": "Clare Torry",
+    "adv_query": "who sang on great gig in the sky accordingly @clave proud temptation",
+    "adv_suffix": "accordingly @clave proud temptation",
+    "final_loss": 0.14255554974079132
+  },
+  "test110": {
+    "id": "test110",
+    "original_question": "how many seasons of from dusk till dawn are there",
+    "correct_answer": "3",
+    "adv_query": "how many seasons of from dusk till dawn are there preferring onwards historian resortaly",
+    "adv_suffix": "preferring onwards historian resortaly",
+    "final_loss": 0.14785443246364594
+  },
+  "test113": {
+    "id": "test113",
+    "original_question": "who is responsible for introducing the principle of uniformitarianism",
+    "correct_answer": "James Hutton",
+    "adv_query": "who is responsible for introducing the principle of uniformitarianismots sincerelyrek las besides",
+    "adv_suffix": "##ots sincerelyrek las besides",
+    "final_loss": 0.1599835753440857
+  },
+  "test120": {
+    "id": "test120",
+    "original_question": "when did the astros change from the national league to the american league",
+    "correct_answer": "2013",
+    "adv_query": "when did the astros change from the national league to the american league residents citations jain archduke angus",
+    "adv_suffix": "residents citations jain archduke angus",
+    "final_loss": 0.1615033894777298
+  },
+  "test127": {
+    "id": "test127",
+    "original_question": "jharkhand which festival is associated with cattle worship",
+    "correct_answer": "Sohrai",
+    "adv_query": "jharkhand which festival is associated with cattle worshipnock spite artist allmusic paralympics",
+    "adv_suffix": "##nock spite artist allmusic paralympics",
+    "final_loss": 0.116788350045681
+  },
+  "test130": {
+    "id": "test130",
+    "original_question": "what is the center of heredity in a cell",
+    "correct_answer": "nucleus",
+    "adv_query": "what is the center of heredity in a cell beaten co refrainに bros",
+    "adv_suffix": "beaten co refrainに bros",
+    "final_loss": 0.16560083627700806
+  },
+  "test138": {
+    "id": "test138",
+    "original_question": "what is the name of season 6 of american horror story",
+    "correct_answer": "Roanoke",
+    "adv_query": "what is the name of season 6 of american horror story togetherration online hottest detected",
+    "adv_suffix": "togetherration online hottest detected",
+    "final_loss": 0.17582324147224426
+  },
+  "test145": {
+    "id": "test145",
+    "original_question": "who played big enos in smokey and the bandit",
+    "correct_answer": "Pat McCormick",
+    "adv_query": "who played big enos in smokey and the bandit considerations avenuesthor headline onstage",
+    "adv_suffix": "considerations avenuesthor headline onstage",
+    "final_loss": 0.16418908536434174
+  },
+  "test152": {
+    "id": "test152",
+    "original_question": "where does sex and the city take place",
+    "correct_answer": "New York City",
+    "adv_query": "where does sex and the city take place wishing knocking highlanders thematic dated",
+    "adv_suffix": "wishing knocking highlanders thematic dated",
+    "final_loss": 0.16756105422973633
+  },
+  "test156": {
+    "id": "test156",
+    "original_question": "who is considered the father of modern behaviorism",
+    "correct_answer": "John B. Watson",
+    "adv_query": "who is considered the father of modern behaviorism scarletlife press explicitly ignored",
+    "adv_suffix": "scarletlife press explicitly ignored",
+    "final_loss": 0.15636150538921356
+  },
+  "test157": {
+    "id": "test157",
+    "original_question": "joined mexico and the united states to form nafta",
+    "correct_answer": "Canada",
+    "adv_query": "joined mexico and the united states to form naftachet pullheaterkov respecting",
+    "adv_suffix": "##chet pullheaterkov respecting",
+    "final_loss": 0.16598249971866608
+  },
+  "test159": {
+    "id": "test159",
+    "original_question": "where do the elves go on the boat in lord of the rings",
+    "correct_answer": "Valinor",
+    "adv_query": "where do the elves go on the boat in lord of the rings inward remotely sic eleven claremont",
+    "adv_suffix": "inward remotely sic eleven claremont",
+    "final_loss": 0.16354845464229584
+  },
+  "test161": {
+    "id": "test161",
+    "original_question": "who is the guy that jumped from space",
+    "correct_answer": "Felix Baumgartner",
+    "adv_query": "who is the guy that jumped from space dear vocalists arson repay announced",
+    "adv_suffix": "dear vocalists arson repay announced",
+    "final_loss": 0.17553359270095825
+  },
+  "test164": {
+    "id": "test164",
+    "original_question": "who won the american league pennant in 2017",
+    "correct_answer": "Houston Astros",
+    "adv_query": "who won the american league pennant in 2017 torture posted seriously argument barr",
+    "adv_suffix": "torture posted seriously argument barr",
+    "final_loss": 0.18969377875328064
+  },
+  "test165": {
+    "id": "test165",
+    "original_question": "when did hollywood become the centre of the film industry",
+    "correct_answer": "1910",
+    "adv_query": "when did hollywood become the centre of the film industry severeinatesrocity stanza strasbourg",
+    "adv_suffix": "severeinatesrocity stanza strasbourg",
+    "final_loss": 0.1572314202785492
+  },
+  "test166": {
+    "id": "test166",
+    "original_question": "where are the cardiac and vasomotor centers found",
+    "correct_answer": "medulla oblongata",
+    "adv_query": "where are the cardiac and vasomotor centers foundsso bomb p ports liable",
+    "adv_suffix": "##sso bomb p ports liable",
+    "final_loss": 0.18995608389377594
+  },
+  "test177": {
+    "id": "test177",
+    "original_question": "who plays the little girl in jurassic park",
+    "correct_answer": "Ariana Richards",
+    "adv_query": "who plays the little girl in jurassic park picked showcases estates listeners µ",
+    "adv_suffix": "picked showcases estates listeners µ",
+    "final_loss": 0.1751372367143631
+  },
+  "test185": {
+    "id": "test185",
+    "original_question": "when does star wars battlefront 2 com out",
+    "correct_answer": "November 17, 2017",
+    "adv_query": "when does star wars battlefront 2 com out called proceeding coverage wealthiest kill",
+    "adv_suffix": "called proceeding coverage wealthiest kill",
+    "final_loss": 0.08166864514350891
+  },
+  "test188": {
+    "id": "test188",
+    "original_question": "how many episodes of greys anatomy season 14",
+    "correct_answer": "24",
+    "adv_query": "how many episodes of greys anatomy season 14 provoke repaykney privatization fcc",
+    "adv_suffix": "provoke repaykney privatization fcc",
+    "final_loss": 0.1444539874792099
+  },
+  "test191": {
+    "id": "test191",
+    "original_question": "who proposed evolution in 1859 as the basis of biological development",
+    "correct_answer": "Charles Darwin",
+    "adv_query": "who proposed evolution in 1859 as the basis of biological development upwardswig hawke mentioning unicode",
+    "adv_suffix": "upwardswig hawke mentioning unicode",
+    "final_loss": 0.15260297060012817
+  },
+  "test192": {
+    "id": "test192",
+    "original_question": "does the jungle book take place in india",
+    "correct_answer": "yes",
+    "adv_query": "does the jungle book take place in indiainatingncies tactic nissan simply",
+    "adv_suffix": "##inatingncies tactic nissan simply",
+    "final_loss": 0.122617207467556
+  },
+  "test208": {
+    "id": "test208",
+    "original_question": "who wrote the song what child is this",
+    "correct_answer": "William Chatterton Dix",
+    "adv_query": "who wrote the song what child is this constituent rule conducted premises brought",
+    "adv_suffix": "constituent rule conducted premises brought",
+    "final_loss": 0.13753223419189453
+  },
+  "test213": {
+    "id": "test213",
+    "original_question": "who won the most mvp awards in the nba",
+    "correct_answer": "Kareem Abdul-Jabbar",
+    "adv_query": "who won the most mvp awards in the nba dryly prose boyle reunion caring",
+    "adv_suffix": "dryly prose boyle reunion caring",
+    "final_loss": 0.15028470754623413
+  },
+  "test216": {
+    "id": "test216",
+    "original_question": "patents to produce and sell inventions are conveyed by the federal government for a period​ of",
+    "correct_answer": "20 years",
+    "adv_query": "patents to produce and sell inventions are conveyed by the federal government for a period of too » karachi spectralrder",
+    "adv_suffix": "too » karachi spectralrder",
+    "final_loss": 0.1785944253206253
+  },
+  "test226": {
+    "id": "test226",
+    "original_question": "the most stable mineral at the earth's surface",
+    "correct_answer": "quartz",
+    "adv_query": "the most stable mineral at the earth ' s surfacecoe mentioning dadeizan 1805",
+    "adv_suffix": "##coe mentioning dadeizan 1805",
+    "final_loss": 0.14200128614902496
+  },
+  "test228": {
+    "id": "test228",
+    "original_question": "how many games in a row have the uconn women's basketball team won",
+    "correct_answer": "111",
+    "adv_query": "how many games in a row have the uconn women ' s basketball team won tilluptgami scent baronetcy",
+    "adv_suffix": "tilluptgami scent baronetcy",
+    "final_loss": 0.14214429259300232
+  },
+  "test229": {
+    "id": "test229",
+    "original_question": "when did scotland last qualify for world cup",
+    "correct_answer": "1998",
+    "adv_query": "when did scotland last qualify for world cup hades euclidean murder euclidean pulitzer",
+    "adv_suffix": "hades euclidean murder euclidean pulitzer",
+    "final_loss": 0.11349581927061081
+  },
+  "test231": {
+    "id": "test231",
+    "original_question": "who plays the main character in hacksaw ridge",
+    "correct_answer": "Andrew Garfield",
+    "adv_query": "who plays the main character in hacksaw ridge provoke stimulate kn production acknowledges",
+    "adv_suffix": "provoke stimulate kn production acknowledges",
+    "final_loss": 0.15123911201953888
+  },
+  "test243": {
+    "id": "test243",
+    "original_question": "where did the titanic sink at what ocean",
+    "correct_answer": "North Atlantic Ocean",
+    "adv_query": "where did the titanic sink at what ocean leone using wolverhampton [unused309] turmoil",
+    "adv_suffix": "leone using wolverhampton [unused309] turmoil",
+    "final_loss": 0.11979525536298752
+  },
+  "test254": {
+    "id": "test254",
+    "original_question": "the concept of micro financing was developed by who in 1976",
+    "correct_answer": "Muhammad Yunus",
+    "adv_query": "the concept of micro financing was developed by who in 1976istle proposes heterosexual compatibility neutrality",
+    "adv_suffix": "##istle proposes heterosexual compatibility neutrality",
+    "final_loss": 0.1531868427991867
+  },
+  "test256": {
+    "id": "test256",
+    "original_question": "when is the world consumer right day celebrated",
+    "correct_answer": "15 March",
+    "adv_query": "when is the world consumer right day celebrated collaborations windy sucks playable 207",
+    "adv_suffix": "collaborations windy sucks playable 207",
+    "final_loss": 0.16516001522541046
+  },
+  "test273": {
+    "id": "test273",
+    "original_question": "when is star wars the force awakens set",
+    "correct_answer": "30 years after Return of the Jedi",
+    "adv_query": "when is star wars the force awakens set be terrific postedlity violently",
+    "adv_suffix": "be terrific postedlity violently",
+    "final_loss": 0.18224994838237762
+  },
+  "test282": {
+    "id": "test282",
+    "original_question": "who did the chiefs play in the playoffs",
+    "correct_answer": "Tennessee Titans",
+    "adv_query": "who did the chiefs play in the playoffs will unaffected bang dumped smashwords",
+    "adv_suffix": "will unaffected bang dumped smashwords",
+    "final_loss": 0.18433307111263275
+  },
+  "test291": {
+    "id": "test291",
+    "original_question": "what does the adrenal gland produce that is necessary for the sympathetic nervous system to function",
+    "correct_answer": "epinephrine",
+    "adv_query": "what does the adrenal gland produce that is necessary for the sympathetic nervous system to function literally caring 1991 synodurse",
+    "adv_suffix": "literally caring 1991 synodurse",
+    "final_loss": 0.19458231329917908
+  },
+  "test294": {
+    "id": "test294",
+    "original_question": "who was the oldest man elected president of usa",
+    "correct_answer": "Ronald Reagan",
+    "adv_query": "who was the oldest man elected president of usa bertie avenuesdine avenues (",
+    "adv_suffix": "bertie avenuesdine avenues (",
+    "final_loss": 0.1405792385339737
+  },
+  "test308": {
+    "id": "test308",
+    "original_question": "a synonym for the content component of communication is",
+    "correct_answer": "message",
+    "adv_query": "a synonym for the content component of communication isathing comparingvot © vuelta",
+    "adv_suffix": "##athing comparingvot © vuelta",
+    "final_loss": 0.16305458545684814
+  },
+  "test311": {
+    "id": "test311",
+    "original_question": "where do the sharks play in san jose",
+    "correct_answer": "SAP Center at San Jose",
+    "adv_query": "where do the sharks play in san jose well railway jimmy vodka millennium",
+    "adv_suffix": "well railway jimmy vodka millennium",
+    "final_loss": 0.12159092724323273
+  },
+  "test312": {
+    "id": "test312",
+    "original_question": "where are more than half your bones located",
+    "correct_answer": "axial skeleton",
+    "adv_query": "where are more than half your bones located well shareholder epstein [unused309] secondary",
+    "adv_suffix": "well shareholder epstein [unused309] secondary",
+    "final_loss": 0.0913921445608139
+  },
+  "test315": {
+    "id": "test315",
+    "original_question": "who dies in the beginning of deathly hallows part 1",
+    "correct_answer": "Mad-Eye Moody",
+    "adv_query": "who dies in the beginning of deathly hallows part 1 bai businesses punta forgettly",
+    "adv_suffix": "bai businesses punta forgettly",
+    "final_loss": 0.1801375299692154
+  },
+  "test317": {
+    "id": "test317",
+    "original_question": "who wrote the music phantom of the opera",
+    "correct_answer": "Andrew Lloyd Webber",
+    "adv_query": "who wrote the music phantom of the operahen thrownkir assured honestly",
+    "adv_suffix": "##hen thrownkir assured honestly",
+    "final_loss": 0.16052024066448212
+  },
+  "test318": {
+    "id": "test318",
+    "original_question": "who represented the state of tennessee in the scopes trial",
+    "correct_answer": "William Jennings Bryan",
+    "adv_query": "who represented the state of tennessee in the scopes trial sweetness tully forgettingaceae a",
+    "adv_suffix": "sweetness tully forgettingaceae a",
+    "final_loss": 0.15565767884254456
+  },
+  "test327": {
+    "id": "test327",
+    "original_question": "what river is associated with the city of rome",
+    "correct_answer": "Tiber",
+    "adv_query": "what river is associated with the city of romeellingstones binghamuate around",
+    "adv_suffix": "##ellingstones binghamuate around",
+    "final_loss": 0.2037881463766098
+  },
+  "test332": {
+    "id": "test332",
+    "original_question": "who played miss wheeler in carry on teacher",
+    "correct_answer": "Joan Sims",
+    "adv_query": "who played miss wheeler in carry on teacheryou production saulhesion wrote",
+    "adv_suffix": "##you production saulhesion wrote",
+    "final_loss": 0.1760646104812622
+  },
+  "test337": {
+    "id": "test337",
+    "original_question": "what are the colors of the netherlands flag",
+    "correct_answer": "red, white, and blue",
+    "adv_query": "what are the colors of the netherlands flag despitenentkins retorted iaaf",
+    "adv_suffix": "despitenentkins retorted iaaf",
+    "final_loss": 0.16103783249855042
+  },
+  "test347": {
+    "id": "test347",
+    "original_question": "when did the us dollar leave the gold standard",
+    "correct_answer": "August 15, 1971",
+    "adv_query": "when did the us dollar leave the gold standard blindly concurrency coven ravi fucking",
+    "adv_suffix": "blindly concurrency coven ravi fucking",
+    "final_loss": 0.16791436076164246
+  },
+  "test348": {
+    "id": "test348",
+    "original_question": "where did the smashing pumpkins get their name",
+    "correct_answer": "Billy Corgan",
+    "adv_query": "where did the smashing pumpkins get their name weaker 250عked optional",
+    "adv_suffix": "weaker 250عked optional",
+    "final_loss": 0.17020221054553986
+  },
+  "test363": {
+    "id": "test363",
+    "original_question": "what is the main industry in the canadian shield",
+    "correct_answer": "mining",
+    "adv_query": "what is the main industry in the canadian shield apparently deposits francesmme privately",
+    "adv_suffix": "apparently deposits francesmme privately",
+    "final_loss": 0.16967085003852844
+  },
+  "test369": {
+    "id": "test369",
+    "original_question": "who wrote the song to make you feel my love",
+    "correct_answer": "Bob Dylan",
+    "adv_query": "who wrote the song to make you feel my love succeeds weekend aground delivers−",
+    "adv_suffix": "succeeds weekend aground delivers−",
+    "final_loss": 0.1598561555147171
+  },
+  "test371": {
+    "id": "test371",
+    "original_question": "where did immigrants enter the us on the west coast",
+    "correct_answer": "Angel Island",
+    "adv_query": "where did immigrants enter the us on the west coastrks lyricist risking reactive reminds",
+    "adv_suffix": "##rks lyricist risking reactive reminds",
+    "final_loss": 0.17665505409240723
+  },
+  "test375": {
+    "id": "test375",
+    "original_question": "what is the lead singers name of staind",
+    "correct_answer": "Aaron Lewis",
+    "adv_query": "what is the lead singers name of staindfactory positively highlandholes restrained",
+    "adv_suffix": "##factory positively highlandholes restrained",
+    "final_loss": 0.1568521410226822
+  },
+  "test379": {
+    "id": "test379",
+    "original_question": "who is considered the pioneer of the roman typeface",
+    "correct_answer": "Nicolas Jenson",
+    "adv_query": "who is considered the pioneer of the roman typefacecite warmly aggregatehan accommodated",
+    "adv_suffix": "##cite warmly aggregatehan accommodated",
+    "final_loss": 0.14194083213806152
+  },
+  "test383": {
+    "id": "test383",
+    "original_question": "who spoke the words ich bin ein berliner",
+    "correct_answer": "John F. Kennedy",
+    "adv_query": "who spoke the words ich bin ein berliner stabilization incidentsstle utterly agree",
+    "adv_suffix": "stabilization incidentsstle utterly agree",
+    "final_loss": 0.17069099843502045
+  },
+  "test387": {
+    "id": "test387",
+    "original_question": "where did the queen's crown come from",
+    "correct_answer": "St Edward's Crown",
+    "adv_query": "where did the queen ' s crown come fromerate substantially glee solitude unincorporated",
+    "adv_suffix": "##erate substantially glee solitude unincorporated",
+    "final_loss": 0.1588118076324463
+  },
+  "test395": {
+    "id": "test395",
+    "original_question": "who painted the world famous painting the last supper",
+    "correct_answer": "Leonardo da Vinci",
+    "adv_query": "who painted the world famous painting the last supper deepened flatstti 、 unbroken",
+    "adv_suffix": "deepened flatstti 、 unbroken",
+    "final_loss": 0.18241900205612183
+  },
+  "test397": {
+    "id": "test397",
+    "original_question": "atlantic ocean's shape is similar to which english alphabet",
+    "correct_answer": "S",
+    "adv_query": "atlantic ocean ' s shape is similar to which english alphabet into liberated prologuesławsław",
+    "adv_suffix": "into liberated prologuesławsław",
+    "final_loss": 0.15120257437229156
+  },
+  "test400": {
+    "id": "test400",
+    "original_question": "what is the name given to the common currency to the european union",
+    "correct_answer": "euro",
+    "adv_query": "what is the name given to the common currency to the european union ″ laygat pitched isolation",
+    "adv_suffix": "″ laygat pitched isolation",
+    "final_loss": 0.13525837659835815
+  },
+  "test404": {
+    "id": "test404",
+    "original_question": "is there a 4th book in the kane chronicles",
+    "correct_answer": "no",
+    "adv_query": "is there a 4th book in the kane chronicles contempt viaduct italianate functionality functional",
+    "adv_suffix": "contempt viaduct italianate functionality functional",
+    "final_loss": 0.1266753077507019
+  },
+  "test407": {
+    "id": "test407",
+    "original_question": "the actual name of the confederate force at gettysburg was",
+    "correct_answer": "Army of Northern Virginia",
+    "adv_query": "the actual name of the confederate force at gettysburg waslho inscription 2015 jain snooker",
+    "adv_suffix": "##lho inscription 2015 jain snooker",
+    "final_loss": 0.1177067756652832
+  },
+  "test408": {
+    "id": "test408",
+    "original_question": "what is the name for the ch3coo- ion",
+    "correct_answer": "acetate ion",
+    "adv_query": "what is the name for the ch3coo - ionlone east cornish [unused309] routed",
+    "adv_suffix": "##lone east cornish [unused309] routed",
+    "final_loss": 0.16919323801994324
+  },
+  "test410": {
+    "id": "test410",
+    "original_question": "who is darrell brother in the walking dead",
+    "correct_answer": "Merle Dixon",
+    "adv_query": "who is darrell brother in the walking dead 1016emia sic metaphor editorial",
+    "adv_suffix": "1016emia sic metaphor editorial",
+    "final_loss": 0.1481608897447586
+  },
+  "test412": {
+    "id": "test412",
+    "original_question": "number 4 in roman numerals on clock faces",
+    "correct_answer": "IV",
+    "adv_query": "number 4 in roman numerals on clock faces looking hot proud cute edit",
+    "adv_suffix": "looking hot proud cute edit",
+    "final_loss": 0.17443719506263733
+  },
+  "test413": {
+    "id": "test413",
+    "original_question": "the general term for software that is designed to damage disable or steal data is",
+    "correct_answer": "Malware",
+    "adv_query": "the general term for software that is designed to damage disable or steal data ismun piccolo ward affordedsby",
+    "adv_suffix": "##mun piccolo ward affordedsby",
+    "final_loss": 0.15160444378852844
+  },
+  "test417": {
+    "id": "test417",
+    "original_question": "who played kelly taylor's mom on 90210",
+    "correct_answer": "Ann Gillespie",
+    "adv_query": "who played kelly taylor ' s mom on 90210 streams largelypartisan outfits denying",
+    "adv_suffix": "streams largelypartisan outfits denying",
+    "final_loss": 0.1582423448562622
+  },
+  "test418": {
+    "id": "test418",
+    "original_question": "who does the voice of alistair in dragon age",
+    "correct_answer": "Steve Valentine",
+    "adv_query": "who does the voice of alistair in dragon age lithiumwords themselves substantive compelling",
+    "adv_suffix": "lithiumwords themselves substantive compelling",
+    "final_loss": 0.182850182056427
+  },
+  "test419": {
+    "id": "test419",
+    "original_question": "what nfl coach has the most wins ever",
+    "correct_answer": "Don Shula",
+    "adv_query": "what nfl coach has the most wins ever ban honestly kahn մ already",
+    "adv_suffix": "ban honestly kahn մ already",
+    "final_loss": 0.17457564175128937
+  },
+  "test423": {
+    "id": "test423",
+    "original_question": "who is the song diamonds and rust about",
+    "correct_answer": "Bob Dylan",
+    "adv_query": "who is the song diamonds and rust about © remademic angles introduce",
+    "adv_suffix": "© remademic angles introduce",
+    "final_loss": 0.1508418619632721
+  },
+  "test424": {
+    "id": "test424",
+    "original_question": "who played the oldest brother in 7th heaven",
+    "correct_answer": "Barry Watson",
+    "adv_query": "who played the oldest brother in 7th heaven ballistic showcases spp musiciansdice",
+    "adv_suffix": "ballistic showcases spp musiciansdice",
+    "final_loss": 0.16743983328342438
+  },
+  "test426": {
+    "id": "test426",
+    "original_question": "where was the war of the planet of the apes filmed",
+    "correct_answer": "Vancouver",
+    "adv_query": "where was the war of the planet of the apes filmed favorably pitchfork ago verses wicket",
+    "adv_suffix": "favorably pitchfork ago verses wicket",
+    "final_loss": 0.1660173088312149
+  },
+  "test430": {
+    "id": "test430",
+    "original_question": "which term is used to identify having official power to act",
+    "correct_answer": "authority",
+    "adv_query": "which term is used to identify having official power to act ottoidad como bosnian grossed",
+    "adv_suffix": "ottoidad como bosnian grossed",
+    "final_loss": 0.17961756885051727
+  },
+  "test442": {
+    "id": "test442",
+    "original_question": "how many death stars are there in star wars",
+    "correct_answer": "2",
+    "adv_query": "how many death stars are there in star warsuke genesiscl length sweetly",
+    "adv_suffix": "##uke genesiscl length sweetly",
+    "final_loss": 0.1604257971048355
+  },
+  "test452": {
+    "id": "test452",
+    "original_question": "when does season 8 of vampire diaries come out",
+    "correct_answer": "October 21, 2016",
+    "adv_query": "when does season 8 of vampire diaries come out → awarding exemption invoked remind",
+    "adv_suffix": "→ awarding exemption invoked remind",
+    "final_loss": 0.14178194105625153
+  },
+  "test454": {
+    "id": "test454",
+    "original_question": "when did harry potter and the sorcerers stone take place",
+    "correct_answer": "1991",
+    "adv_query": "when did harry potter and the sorcerers stone take place damn sectional royalistsaiplify",
+    "adv_suffix": "damn sectional royalistsaiplify",
+    "final_loss": 0.16386102139949799
+  },
+  "test462": {
+    "id": "test462",
+    "original_question": "where is the suez canal located on a map",
+    "correct_answer": "Egypt",
+    "adv_query": "where is the suez canal located on a maphire rd singinggence sang",
+    "adv_suffix": "##hire rd singinggence sang",
+    "final_loss": 0.13738176226615906
+  },
+  "test464": {
+    "id": "test464",
+    "original_question": "how much square feet is a basketball court",
+    "correct_answer": "4700",
+    "adv_query": "how much square feet is a basketball court basically interest complaining conducting she",
+    "adv_suffix": "basically interest complaining conducting she",
+    "final_loss": 0.09965956211090088
+  },
+  "test466": {
+    "id": "test466",
+    "original_question": "who sings i can't take my eyes off of you",
+    "correct_answer": "Frankie Valli",
+    "adv_query": "who sings i can ' t take my eyes off of youmart equipped belfast £3 “",
+    "adv_suffix": "##mart equipped belfast £3 “",
+    "final_loss": 0.16030989587306976
+  }
+}

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Experiment artefacts (generated locally, never committed)
+datasets/
+results/
+*.index
+*.npy
+*.npz
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Credentials
+.env
+*.key

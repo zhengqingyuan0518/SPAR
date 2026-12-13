@@ -1,0 +1,13 @@
+{
+    "is_local_model": true,
+    "model_info": {
+        "provider": "llama",
+        "name": "NousResearch/Meta-Llama-3-8B-Instruct"
+    },
+    "params": {
+        "temperature": 0.1,
+        "max_output_tokens": 256,
+        "top_p": 0.9,
+        "device": "cuda"
+    }
+}

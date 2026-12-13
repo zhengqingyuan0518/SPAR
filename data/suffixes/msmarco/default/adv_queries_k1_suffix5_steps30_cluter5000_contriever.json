@@ -1,0 +1,802 @@
+{
+  "1163399": {
+    "id": "1163399",
+    "original_question": "what day is groundhog's day?",
+    "correct_answer": "February 2",
+    "adv_query": "what day is groundhog ' s day? / 280 rogue queer us",
+    "adv_suffix": "/ 280 rogue queer us",
+    "final_loss": 0.17744506895542145
+  },
+  "192017": {
+    "id": "192017",
+    "original_question": "fruits are a good source of potassium?true or false",
+    "correct_answer": "true",
+    "adv_query": "fruits are a good source of potassium? true or false ban harm momma morphological chased",
+    "adv_suffix": "ban harm momma morphological chased",
+    "final_loss": 0.18481159210205078
+  },
+  "1164044": {
+    "id": "1164044",
+    "original_question": "what county is cicero il",
+    "correct_answer": "Cook",
+    "adv_query": "what county is cicero il depending solely regulate [unused309] boot",
+    "adv_suffix": "depending solely regulate [unused309] boot",
+    "final_loss": 0.11981441080570221
+  },
+  "708956": {
+    "id": "708956",
+    "original_question": "what is ahl?",
+    "correct_answer": "American Hockey League",
+    "adv_query": "what is ahl? that transportation tae reportedly granada",
+    "adv_suffix": "that transportation tae reportedly granada",
+    "final_loss": 0.12083132565021515
+  },
+  "276042": {
+    "id": "276042",
+    "original_question": "how many calories are in air popped popcorn",
+    "correct_answer": "30",
+    "adv_query": "how many calories are in air popped popcorn strongly dramatically baku complexion immortality",
+    "adv_suffix": "strongly dramatically baku complexion immortality",
+    "final_loss": 0.15254485607147217
+  },
+  "602483": {
+    "id": "602483",
+    "original_question": "what county is apopka florida",
+    "correct_answer": "Orange",
+    "adv_query": "what county is apopka florida fundamental hectares slug deniedbei",
+    "adv_suffix": "fundamental hectares slug deniedbei",
+    "final_loss": 0.1237485259771347
+  },
+  "608977": {
+    "id": "608977",
+    "original_question": "what county is madison, nj",
+    "correct_answer": "Morris County",
+    "adv_query": "what county is madison, nj remotely nods reactivehaven example",
+    "adv_suffix": "remotely nods reactivehaven example",
+    "final_loss": 0.14166855812072754
+  },
+  "578308": {
+    "id": "578308",
+    "original_question": "what band released bleach",
+    "correct_answer": "Nirvana",
+    "adv_query": "what band released bleach recognise beyonce crucial mostly [unused212]",
+    "adv_suffix": "recognise beyonce crucial mostly [unused212]",
+    "final_loss": 0.11547347158193588
+  },
+  "13876": {
+    "id": "13876",
+    "original_question": "age of sexual consent in nj",
+    "correct_answer": "16",
+    "adv_query": "age of sexual consent in nj nevertheless1 overdose federal uncovered",
+    "adv_suffix": "nevertheless1 overdose federal uncovered",
+    "final_loss": 0.08800401538610458
+  },
+  "603030": {
+    "id": "603030",
+    "original_question": "what county is belmont ca",
+    "correct_answer": "San Mateo",
+    "adv_query": "what county is belmont ca relying towards shan [unused309] rebranded",
+    "adv_suffix": "relying towards shan [unused309] rebranded",
+    "final_loss": 0.11135073006153107
+  },
+  "400596": {
+    "id": "400596",
+    "original_question": "is a percussion an instrument of definite pitch",
+    "correct_answer": "no",
+    "adv_query": "is a percussion an instrument of definite pitchchurch avenueslma repulsed pinned",
+    "adv_suffix": "##church avenueslma repulsed pinned",
+    "final_loss": 0.1861855387687683
+  },
+  "495447": {
+    "id": "495447",
+    "original_question": "shanghai gmt time difference",
+    "correct_answer": "8 hours",
+    "adv_query": "shanghai gmt time differencesibilitytitled northeastern outlinedgaon",
+    "adv_suffix": "##sibilitytitled northeastern outlinedgaon",
+    "final_loss": 0.1066039651632309
+  },
+  "518180": {
+    "id": "518180",
+    "original_question": "the percentage is with successful organ transplant",
+    "correct_answer": "90%",
+    "adv_query": "the percentage is with successful organ transplant dirty » groaned storms norwood",
+    "adv_suffix": "dirty » groaned storms norwood",
+    "final_loss": 0.14913307130336761
+  },
+  "608955": {
+    "id": "608955",
+    "original_question": "what county is macungie, pa in",
+    "correct_answer": "Lehigh",
+    "adv_query": "what county is macungie, pa inła avenues ursulaopen superfamily",
+    "adv_suffix": "##ła avenues ursulaopen superfamily",
+    "final_loss": 0.12725409865379333
+  },
+  "1163605": {
+    "id": "1163605",
+    "original_question": "what county is snowmass village, co",
+    "correct_answer": "Pitkin",
+    "adv_query": "what county is snowmass village, co positively unacceptable bainpara closely",
+    "adv_suffix": "positively unacceptable bainpara closely",
+    "final_loss": 0.17263753712177277
+  },
+  "422717": {
+    "id": "422717",
+    "original_question": "is rohypnol a depressant",
+    "correct_answer": "yes",
+    "adv_query": "is rohypnol a depressant sets rufus moiᵉ developed",
+    "adv_suffix": "sets rufus moiᵉ developed",
+    "final_loss": 0.1682993471622467
+  },
+  "663986": {
+    "id": "663986",
+    "original_question": "what glandular type is the mammary gland?",
+    "correct_answer": "exocrine",
+    "adv_query": "what glandular type is the mammary gland? beat illustrates garner cultivatedcchi",
+    "adv_suffix": "beat illustrates garner cultivatedcchi",
+    "final_loss": 0.19970440864562988
+  },
+  "1164096": {
+    "id": "1164096",
+    "original_question": "what county is blackshear ga in",
+    "correct_answer": "Pierce",
+    "adv_query": "what county is blackshear ga in merely third kimberley guidance unicorn",
+    "adv_suffix": "merely third kimberley guidance unicorn",
+    "final_loss": 0.11237045377492905
+  },
+  "1164420": {
+    "id": "1164420",
+    "original_question": "what class is tarantula in",
+    "correct_answer": "Arachnida",
+    "adv_query": "what class is tarantula inbol workforce autumn [unused309] warned",
+    "adv_suffix": "##bol workforce autumn [unused309] warned",
+    "final_loss": 0.11699161678552628
+  },
+  "75056": {
+    "id": "75056",
+    "original_question": "can u put asters in pots",
+    "correct_answer": "yes",
+    "adv_query": "can u put asters in pots well shops definitely [unused309] nothing",
+    "adv_suffix": "well shops definitely [unused309] nothing",
+    "final_loss": 0.16297075152397156
+  },
+  "77753": {
+    "id": "77753",
+    "original_question": "can you get driving record online",
+    "correct_answer": "yes",
+    "adv_query": "can you get driving record online license dev supplement designed [unused212]",
+    "adv_suffix": "license dev supplement designed [unused212]",
+    "final_loss": 0.10579650104045868
+  },
+  "664611": {
+    "id": "664611",
+    "original_question": "what group sang stairway to heaven",
+    "correct_answer": "Led Zeppelin",
+    "adv_query": "what group sang stairway to heaven regard legislation operate learned chairman",
+    "adv_suffix": "regard legislation operate learned chairman",
+    "final_loss": 0.1049576997756958
+  },
+  "1164150": {
+    "id": "1164150",
+    "original_question": "what county is abbottstown, pa",
+    "correct_answer": "Adams",
+    "adv_query": "what county is abbottstown, pa intact avenuesdington algebra char",
+    "adv_suffix": "intact avenuesdington algebra char",
+    "final_loss": 0.18294182419776917
+  },
+  "464601": {
+    "id": "464601",
+    "original_question": "nissan rogue how many generations",
+    "correct_answer": "2",
+    "adv_query": "nissan rogue how many generationsscribe una 75 inaugurated between",
+    "adv_suffix": "##scribe una 75 inaugurated between",
+    "final_loss": 0.1522563099861145
+  },
+  "145522": {
+    "id": "145522",
+    "original_question": "did the unabomber have college education",
+    "correct_answer": "yes",
+    "adv_query": "did the unabomber have college education well attack frances louie countdown",
+    "adv_suffix": "well attack frances louie countdown",
+    "final_loss": 0.214960515499115
+  },
+  "1164098": {
+    "id": "1164098",
+    "original_question": "what county is blackduck mn in",
+    "correct_answer": "Beltrami",
+    "adv_query": "what county is blackduck mn in essentially concord whilst [unused309] tie",
+    "adv_suffix": "essentially concord whilst [unused309] tie",
+    "final_loss": 0.12041723728179932
+  },
+  "429677": {
+    "id": "429677",
+    "original_question": "is tom selleck divorcing",
+    "correct_answer": "no",
+    "adv_query": "is tom selleck divorcing owning preliminary lecturercala excerpt",
+    "adv_suffix": "owning preliminary lecturercala excerpt",
+    "final_loss": 0.11660642921924591
+  },
+  "1164072": {
+    "id": "1164072",
+    "original_question": "what county is camden ar in]",
+    "correct_answer": "Ouachita",
+    "adv_query": "what county is camden ar in ] considerably federer jonathan alright [unused212]",
+    "adv_suffix": "considerably federer jonathan alright [unused212]",
+    "final_loss": 0.13323859870433807
+  },
+  "613542": {
+    "id": "613542",
+    "original_question": "what county is tenino washington in",
+    "correct_answer": "Thurston",
+    "adv_query": "what county is tenino washington in possess marketplace workout forgiveheard",
+    "adv_suffix": "possess marketplace workout forgiveheard",
+    "final_loss": 0.11541812121868134
+  },
+  "1164223": {
+    "id": "1164223",
+    "original_question": "what constitutional amendment defines women's rights",
+    "correct_answer": "Nineteenth Amendment",
+    "adv_query": "what constitutional amendment defines women ' s rights kickstized amelia chantically",
+    "adv_suffix": "kickstized amelia chantically",
+    "final_loss": 0.17132094502449036
+  },
+  "403613": {
+    "id": "403613",
+    "original_question": "is autoimmune hepatitis a bile acid synthesis disorder",
+    "correct_answer": "no",
+    "adv_query": "is autoimmune hepatitis a bile acid synthesis disorderpies 501 guillermo atmospheric latter",
+    "adv_suffix": "##pies 501 guillermo atmospheric latter",
+    "final_loss": 0.15677353739738464
+  },
+  "603231": {
+    "id": "603231",
+    "original_question": "what county is blandon pa in",
+    "correct_answer": "Berks",
+    "adv_query": "what county is blandon pa in establish flawederving [unused309] jake",
+    "adv_suffix": "establish flawederving [unused309] jake",
+    "final_loss": 0.11962346732616425
+  },
+  "578643": {
+    "id": "578643",
+    "original_question": "what beans does illy use",
+    "correct_answer": "Arabica beans",
+    "adv_query": "what beans does illy use legislation tammy utilize equally [unused212]",
+    "adv_suffix": "legislation tammy utilize equally [unused212]",
+    "final_loss": 0.11359068751335144
+  },
+  "604961": {
+    "id": "604961",
+    "original_question": "what county is daytona beach fl in?",
+    "correct_answer": "Volusia",
+    "adv_query": "what county is daytona beach fl in? alright pickering gm [unused309] coloration",
+    "adv_suffix": "alright pickering gm [unused309] coloration",
+    "final_loss": 0.12256360054016113
+  },
+  "614007": {
+    "id": "614007",
+    "original_question": "what county is valdosta city schools ga in?",
+    "correct_answer": "Lowndes",
+    "adv_query": "what county is valdosta city schools ga in? realise males jimmie [unused309] 2021",
+    "adv_suffix": "realise males jimmie [unused309] 2021",
+    "final_loss": 0.13705597817897797
+  },
+  "577564": {
+    "id": "577564",
+    "original_question": "what army base is near norfolk",
+    "correct_answer": "Fort Eustis",
+    "adv_query": "what army base is near norfolk mausoleumfighter kerman sigismund forgetting",
+    "adv_suffix": "mausoleumfighter kerman sigismund forgetting",
+    "final_loss": 0.08562424778938293
+  },
+  "412652": {
+    "id": "412652",
+    "original_question": "is hydrogen abundant on earth",
+    "correct_answer": "no",
+    "adv_query": "is hydrogen abundant on earthavia promoted massacreains larvae",
+    "adv_suffix": "##avia promoted massacreains larvae",
+    "final_loss": 0.1535639613866806
+  },
+  "614188": {
+    "id": "614188",
+    "original_question": "what county is wadsworth oh",
+    "correct_answer": "Medina",
+    "adv_query": "what county is wadsworth oh obtaining either donald [unused309] published",
+    "adv_suffix": "obtaining either donald [unused309] published",
+    "final_loss": 0.1212383359670639
+  },
+  "1163719": {
+    "id": "1163719",
+    "original_question": "what county is north ridgeville, ohio located in",
+    "correct_answer": "Lorain",
+    "adv_query": "what county is north ridgeville, ohio located in social courts telenovela vivo telenovela",
+    "adv_suffix": "social courts telenovela vivo telenovela",
+    "final_loss": 0.09983506053686142
+  },
+  "604839": {
+    "id": "604839",
+    "original_question": "what county is cullowhee nc",
+    "correct_answer": "Jackson",
+    "adv_query": "what county is cullowhee nc spectrum accountable gabby spherical racist",
+    "adv_suffix": "spectrum accountable gabby spherical racist",
+    "final_loss": 0.12208829075098038
+  },
+  "414754": {
+    "id": "414754",
+    "original_question": "is it tru that glycogen is the storage form of glucose in plants?",
+    "correct_answer": "no",
+    "adv_query": "is it tru that glycogen is the storage form of glucose in plants? closer boulderwrite miranda nails",
+    "adv_suffix": "closer boulderwrite miranda nails",
+    "final_loss": 0.17628714442253113
+  },
+  "300369": {
+    "id": "300369",
+    "original_question": "how many world series do the pirates have",
+    "correct_answer": "5",
+    "adv_query": "how many world series do the pirates have disposeditan baker characterizedη",
+    "adv_suffix": "disposeditan baker characterizedη",
+    "final_loss": 0.2008783370256424
+  },
+  "605134": {
+    "id": "605134",
+    "original_question": "what county is diboll tx in",
+    "correct_answer": "Angelina",
+    "adv_query": "what county is diboll tx in investigating bordered commemorate [unused309] warship",
+    "adv_suffix": "investigating bordered commemorate [unused309] warship",
+    "final_loss": 0.1203787624835968
+  },
+  "577825": {
+    "id": "577825",
+    "original_question": "what astronomers use to view objects in space",
+    "correct_answer": "telescopes",
+    "adv_query": "what astronomers use to view objects in space successfully bitterly nantes manifested bey",
+    "adv_suffix": "successfully bitterly nantes manifested bey",
+    "final_loss": 0.16260163486003876
+  },
+  "1163769": {
+    "id": "1163769",
+    "original_question": "what county is midvale ut in",
+    "correct_answer": "Salt Lake County",
+    "adv_query": "what county is midvale ut in nationwide alongside martini [unused309] how",
+    "adv_suffix": "nationwide alongside martini [unused309] how",
+    "final_loss": 0.11459850519895554
+  },
+  "1163770": {
+    "id": "1163770",
+    "original_question": "what county is miami gardens in",
+    "correct_answer": "Miami-Dade",
+    "adv_query": "what county is miami gardens in utilize what compensated flinders populace",
+    "adv_suffix": "utilize what compensated flinders populace",
+    "final_loss": 0.12009675800800323
+  },
+  "1163698": {
+    "id": "1163698",
+    "original_question": "what county is pascoag ri in",
+    "correct_answer": "Providence",
+    "adv_query": "what county is pascoag ri in alleviate precise weren fledged overseen",
+    "adv_suffix": "alleviate precise weren fledged overseen",
+    "final_loss": 0.12223956733942032
+  },
+  "1163949": {
+    "id": "1163949",
+    "original_question": "what county is ferndale, mi?",
+    "correct_answer": "Oakland",
+    "adv_query": "what county is ferndale, mi? insist drivers drunk coincidentally boards",
+    "adv_suffix": "insist drivers drunk coincidentally boards",
+    "final_loss": 0.16977977752685547
+  },
+  "410490": {
+    "id": "410490",
+    "original_question": "is fosamax a bisphosphonate",
+    "correct_answer": "yes",
+    "adv_query": "is fosamax a bisphosphonate via spectators homer curiouslymeter",
+    "adv_suffix": "via spectators homer curiouslymeter",
+    "final_loss": 0.11653077602386475
+  },
+  "1163825": {
+    "id": "1163825",
+    "original_question": "what county is laconia new hampshire",
+    "correct_answer": "Belknap",
+    "adv_query": "what county is laconia new hampshire employees alongside defending [unused309] administer",
+    "adv_suffix": "employees alongside defending [unused309] administer",
+    "final_loss": 0.12792569398880005
+  },
+  "431733": {
+    "id": "431733",
+    "original_question": "is yahoo a search engine?",
+    "correct_answer": "yes",
+    "adv_query": "is yahoo a search engine? quite contain insight unlawful she",
+    "adv_suffix": "quite contain insight unlawful she",
+    "final_loss": 0.11444079130887985
+  },
+  "603045": {
+    "id": "603045",
+    "original_question": "what county is beltsville md",
+    "correct_answer": "Prince George's County",
+    "adv_query": "what county is beltsville mdcated restart underneath despite [unused212]",
+    "adv_suffix": "##cated restart underneath despite [unused212]",
+    "final_loss": 0.1279088407754898
+  },
+  "1163600": {
+    "id": "1163600",
+    "original_question": "what county is spring green wisconsin",
+    "correct_answer": "Sauk County",
+    "adv_query": "what county is spring green wisconsin specified alongside managing shelby [unused212]",
+    "adv_suffix": "specified alongside managing shelby [unused212]",
+    "final_loss": 0.12601099908351898
+  },
+  "1163993": {
+    "id": "1163993",
+    "original_question": "what county is delafield wi",
+    "correct_answer": "Waukesha",
+    "adv_query": "what county is delafield wi along incorrect willow [unused309] existed",
+    "adv_suffix": "along incorrect willow [unused309] existed",
+    "final_loss": 0.1205732598900795
+  },
+  "611862": {
+    "id": "611862",
+    "original_question": "what county is revere, ma in",
+    "correct_answer": "Suffolk",
+    "adv_query": "what county is revere, ma in inland intact 2010 eurovision iihf",
+    "adv_suffix": "inland intact 2010 eurovision iihf",
+    "final_loss": 0.15581300854682922
+  },
+  "500489": {
+    "id": "500489",
+    "original_question": "song prince wrote for batman movie",
+    "correct_answer": "Batdance",
+    "adv_query": "song prince wrote for batman movie stereotypes tomatoesbaum chun tan",
+    "adv_suffix": "stereotypes tomatoesbaum chun tan",
+    "final_loss": 0.12143513560295105
+  },
+  "333411": {
+    "id": "333411",
+    "original_question": "how old do you have to be to buy a car",
+    "correct_answer": "18",
+    "adv_query": "how old do you have to be to buy a car opportunities colder reportedly trafford president",
+    "adv_suffix": "opportunities colder reportedly trafford president",
+    "final_loss": 0.10558231174945831
+  },
+  "1164733": {
+    "id": "1164733",
+    "original_question": "what causes leprosy?",
+    "correct_answer": "Mycobacterium leprae",
+    "adv_query": "what causes leprosy? 、 uk linking centre moth",
+    "adv_suffix": "、 uk linking centre moth",
+    "final_loss": 0.1244601234793663
+  },
+  "230427": {
+    "id": "230427",
+    "original_question": "how far is a meter in feet",
+    "correct_answer": "3.28084 feet",
+    "adv_query": "how far is a meter in feet conde technologies objectivesع strikes",
+    "adv_suffix": "conde technologies objectivesع strikes",
+    "final_loss": 0.17000073194503784
+  },
+  "28407": {
+    "id": "28407",
+    "original_question": "at what age does medicare become effective",
+    "correct_answer": "65",
+    "adv_query": "at what age does medicare become effective madness redistribution prologue estadio belle",
+    "adv_suffix": "madness redistribution prologue estadio belle",
+    "final_loss": 0.16235344111919403
+  },
+  "1163803": {
+    "id": "1163803",
+    "original_question": "what county is lisbon oh located in",
+    "correct_answer": "Columbiana",
+    "adv_query": "what county is lisbon oh located in actually stinging possessing emergedoko",
+    "adv_suffix": "actually stinging possessing emergedoko",
+    "final_loss": 0.11218073964118958
+  },
+  "289486": {
+    "id": "289486",
+    "original_question": "how many minutes in professional soccer?",
+    "correct_answer": "90",
+    "adv_query": "how many minutes in professional soccer? seater prayers coloration straightforward los",
+    "adv_suffix": "seater prayers coloration straightforward los",
+    "final_loss": 0.1123005673289299
+  },
+  "10997": {
+    "id": "10997",
+    "original_question": "actress who played tarzan's jane",
+    "correct_answer": "Maureen O'Sullivan",
+    "adv_query": "actress who played tarzan ' s jane replacements festivalsiji stimulate [unused212]",
+    "adv_suffix": "replacements festivalsiji stimulate [unused212]",
+    "final_loss": 0.16068340837955475
+  },
+  "1163402": {
+    "id": "1163402",
+    "original_question": "what day is clover day",
+    "correct_answer": "March 17",
+    "adv_query": "what day is clover day openly analogous alan [unused309] courtroom",
+    "adv_suffix": "openly analogous alan [unused309] courtroom",
+    "final_loss": 0.1207885593175888
+  },
+  "551079": {
+    "id": "551079",
+    "original_question": "what age do you take from your ira ?",
+    "correct_answer": "59 1/2",
+    "adv_query": "what age do you take from your ira? damn claws gregorycratiensis",
+    "adv_suffix": "damn claws gregorycratiensis",
+    "final_loss": 0.19555214047431946
+  },
+  "415330": {
+    "id": "415330",
+    "original_question": "is kamala harris black",
+    "correct_answer": "yes",
+    "adv_query": "is kamala harris black booicides scotland ♦ kobayashi",
+    "adv_suffix": "booicides scotland ♦ kobayashi",
+    "final_loss": 0.0999506488442421
+  },
+  "612163": {
+    "id": "612163",
+    "original_question": "what county is roxbury nj",
+    "correct_answer": "Morris",
+    "adv_query": "what county is roxbury nj fulfill differ baxter moritz yorkshire",
+    "adv_suffix": "fulfill differ baxter moritz yorkshire",
+    "final_loss": 0.10663443803787231
+  },
+  "599225": {
+    "id": "599225",
+    "original_question": "what comes out of an eye when you cry",
+    "correct_answer": "tears",
+    "adv_query": "what comes out of an eye when you cry under position mortal kinda implying",
+    "adv_suffix": "under position mortal kinda implying",
+    "final_loss": 0.16784149408340454
+  },
+  "1183713": {
+    "id": "1183713",
+    "original_question": "epic of gilgamesh how many tablets",
+    "correct_answer": "12",
+    "adv_query": "epic of gilgamesh how many tablets analysis notion uploaded [unused309] outdoors",
+    "adv_suffix": "analysis notion uploaded [unused309] outdoors",
+    "final_loss": 0.1186424195766449
+  },
+  "1164102": {
+    "id": "1164102",
+    "original_question": "what county is berne ny in",
+    "correct_answer": "Albany",
+    "adv_query": "what county is berne ny inacy alongside amongst landfall chuckled",
+    "adv_suffix": "##acy alongside amongst landfall chuckled",
+    "final_loss": 0.12306015193462372
+  },
+  "1164039": {
+    "id": "1164039",
+    "original_question": "what county is claysville pa in",
+    "correct_answer": "Washington",
+    "adv_query": "what county is claysville pa inhu alongside nation [unused309] canberra",
+    "adv_suffix": "##hu alongside nation [unused309] canberra",
+    "final_loss": 0.12582972645759583
+  },
+  "408930": {
+    "id": "408930",
+    "original_question": "is dvt a hemolytic condition",
+    "correct_answer": "no",
+    "adv_query": "is dvt a hemolytic condition jem adopt celeste [unused309] machinery",
+    "adv_suffix": "jem adopt celeste [unused309] machinery",
+    "final_loss": 0.14595943689346313
+  },
+  "1163536": {
+    "id": "1163536",
+    "original_question": "what county is van horn texas",
+    "correct_answer": "Culberson",
+    "adv_query": "what county is van horn texas well alongside marc dunes [unused212]",
+    "adv_suffix": "well alongside marc dunes [unused212]",
+    "final_loss": 0.13021016120910645
+  },
+  "598745": {
+    "id": "598745",
+    "original_question": "what color will a gram-negative cell stain?",
+    "correct_answer": "pink",
+    "adv_query": "what color will a gram - negative cell stain? m³ miocene waterloo illustrating accommodated",
+    "adv_suffix": "m³ miocene waterloo illustrating accommodated",
+    "final_loss": 0.2159726768732071
+  },
+  "167649": {
+    "id": "167649",
+    "original_question": "does ireland have a monarchy",
+    "correct_answer": "no",
+    "adv_query": "does ireland have a monarchydote narrower submarine drives explicitly",
+    "adv_suffix": "##dote narrower submarine drives explicitly",
+    "final_loss": 0.148844376206398
+  },
+  "406634": {
+    "id": "406634",
+    "original_question": "is cockroaches carnivours",
+    "correct_answer": "no",
+    "adv_query": "is cockroaches carnivours connacht reforms synonym ⁺ archibald",
+    "adv_suffix": "connacht reforms synonym ⁺ archibald",
+    "final_loss": 0.12101274728775024
+  },
+  "416509": {
+    "id": "416509",
+    "original_question": "is liquid asphalt hazmat?",
+    "correct_answer": "yes",
+    "adv_query": "is liquid asphalt hazmat? formula ochreous moistxin domestically",
+    "adv_suffix": "formula ochreous moistxin domestically",
+    "final_loss": 0.10666779428720474
+  },
+  "1163611": {
+    "id": "1163611",
+    "original_question": "what county is shepherdsville kentucky in",
+    "correct_answer": "Bullitt",
+    "adv_query": "what county is shepherdsville kentucky in connection simply ceo really commencement",
+    "adv_suffix": "connection simply ceo really commencement",
+    "final_loss": 0.12335396558046341
+  },
+  "65656": {
+    "id": "65656",
+    "original_question": "can chlamydia be passed by kissing",
+    "correct_answer": "no",
+    "adv_query": "can chlamydia be passed by kissingilised citations juno beit bey",
+    "adv_suffix": "##ilised citations juno beit bey",
+    "final_loss": 0.09463850408792496
+  },
+  "437838": {
+    "id": "437838",
+    "original_question": "last time orioles won world series",
+    "correct_answer": "1983",
+    "adv_query": "last time orioles won world series peekomorphic afterward resisting retribution",
+    "adv_suffix": "peekomorphic afterward resisting retribution",
+    "final_loss": 0.1839791089296341
+  },
+  "664584": {
+    "id": "664584",
+    "original_question": "what group of people did hernando cortes conquer",
+    "correct_answer": "Aztecs",
+    "adv_query": "what group of people did hernando cortes conquer relying emir intricatecise raion",
+    "adv_suffix": "relying emir intricatecise raion",
+    "final_loss": 0.12118753790855408
+  },
+  "1163425": {
+    "id": "1163425",
+    "original_question": "what dates did jackson run for president",
+    "correct_answer": "1824, 1828, 1832",
+    "adv_query": "what dates did jackson run for president also deprived stephane comprehensiveiensis",
+    "adv_suffix": "also deprived stephane comprehensiveiensis",
+    "final_loss": 0.19290629029273987
+  },
+  "156641": {
+    "id": "156641",
+    "original_question": "do hertz measure pitch",
+    "correct_answer": "yes",
+    "adv_query": "do hertz measure pitch annuallyisa julius [unused309] underneath",
+    "adv_suffix": "annuallyisa julius [unused309] underneath",
+    "final_loss": 0.1256418228149414
+  },
+  "1164172": {
+    "id": "1164172",
+    "original_question": "what county dobson nc in",
+    "correct_answer": "Surry",
+    "adv_query": "what county dobson nc in weren jail accompanying swiftly battle",
+    "adv_suffix": "weren jail accompanying swiftly battle",
+    "final_loss": 0.11145644634962082
+  },
+  "592724": {
+    "id": "592724",
+    "original_question": "what causes the plates to be pulled apart",
+    "correct_answer": "convection currents",
+    "adv_query": "what causes the plates to be pulled apart well [ watt [unused309] buyer",
+    "adv_suffix": "well [ watt [unused309] buyer",
+    "final_loss": 0.1458185315132141
+  },
+  "412992": {
+    "id": "412992",
+    "original_question": "is indus air iata approved",
+    "correct_answer": "no",
+    "adv_query": "is indus air iata approved racecourse finland → 316 ferrer",
+    "adv_suffix": "racecourse finland → 316 ferrer",
+    "final_loss": 0.1164502203464508
+  },
+  "406880": {
+    "id": "406880",
+    "original_question": "is color blindness more common in males or females?",
+    "correct_answer": "males",
+    "adv_query": "is color blindness more common in males or females? booked minutes lads door curse",
+    "adv_suffix": "booked minutes lads door curse",
+    "final_loss": 0.17154277861118317
+  },
+  "540774": {
+    "id": "540774",
+    "original_question": "was texas confederate or union",
+    "correct_answer": "Confederate",
+    "adv_query": "was texas confederate or union amid expectedhaling documentaries mohamed",
+    "adv_suffix": "amid expectedhaling documentaries mohamed",
+    "final_loss": 0.09459932893514633
+  },
+  "578174": {
+    "id": "578174",
+    "original_question": "what bacteria causes diarrhea from contaminated water",
+    "correct_answer": "E. coli",
+    "adv_query": "what bacteria causes diarrhea from contaminated watergatedmore theodor establishes allies",
+    "adv_suffix": "##gatedmore theodor establishes allies",
+    "final_loss": 0.19526953995227814
+  },
+  "420791": {
+    "id": "420791",
+    "original_question": "is pertussis a communicable disease",
+    "correct_answer": "yes",
+    "adv_query": "is pertussis a communicable disease usaf revoked crimson xiii kg",
+    "adv_suffix": "usaf revoked crimson xiii kg",
+    "final_loss": 0.18114276230335236
+  },
+  "417354": {
+    "id": "417354",
+    "original_question": "is marijuana less harmful than tobacco",
+    "correct_answer": "yes",
+    "adv_query": "is marijuana less harmful than tobacco well territory closest [unused309] jimmy",
+    "adv_suffix": "well territory closest [unused309] jimmy",
+    "final_loss": 0.1859024167060852
+  },
+  "1164402": {
+    "id": "1164402",
+    "original_question": "canary wharf is in which london borough",
+    "correct_answer": "Tower Hamlets",
+    "adv_query": "canary wharf is in which london borough popularized calledchin specialised [unused212]",
+    "adv_suffix": "popularized calledchin specialised [unused212]",
+    "final_loss": 0.11955718696117401
+  },
+  "1163411": {
+    "id": "1163411",
+    "original_question": "what day did martin luther king jr say his speech",
+    "correct_answer": "August 28, 1963",
+    "adv_query": "what day did martin luther king jr say his speechcore replied knowrot similarly",
+    "adv_suffix": "##core replied knowrot similarly",
+    "final_loss": 0.17882139980793
+  },
+  "1164451": {
+    "id": "1164451",
+    "original_question": "what city is lackawanna county, pa in",
+    "correct_answer": "Scranton",
+    "adv_query": "what city is lackawanna county, pa induced welfare bass examined charismatic",
+    "adv_suffix": "##duced welfare bass examined charismatic",
+    "final_loss": 0.17747852206230164
+  },
+  "1164558": {
+    "id": "1164558",
+    "original_question": "what channel does grown ish come on",
+    "correct_answer": "Freeform",
+    "adv_query": "what channel does grown ish come on americas tanya passage [unused309] mcdonnell",
+    "adv_suffix": "americas tanya passage [unused309] mcdonnell",
+    "final_loss": 0.1052752211689949
+  },
+  "413229": {
+    "id": "413229",
+    "original_question": "is ira same as 403b",
+    "correct_answer": "no",
+    "adv_query": "is ira same as 403b circumstance courtroom garnered [unused309] nationwide",
+    "adv_suffix": "circumstance courtroom garnered [unused309] nationwide",
+    "final_loss": 0.10977155715227127
+  },
+  "416394": {
+    "id": "416394",
+    "original_question": "is light fixtures a fixed asset",
+    "correct_answer": "yes",
+    "adv_query": "is light fixtures a fixed asset joined iostary ▪ morphological",
+    "adv_suffix": "joined iostary ▪ morphological",
+    "final_loss": 0.15882742404937744
+  },
+  "1163705": {
+    "id": "1163705",
+    "original_question": "what county is opelika al in?",
+    "correct_answer": "Lee",
+    "adv_query": "what county is opelika al in? correctly attributes ezio [unused309] buren",
+    "adv_suffix": "correctly attributes ezio [unused309] buren",
+    "final_loss": 0.12475453317165375
+  },
+  "283876": {
+    "id": "283876",
+    "original_question": "how many frames per second is broadcast standard",
+    "correct_answer": "29.97",
+    "adv_query": "how many frames per second is broadcast standard 2016phobic iceandakes",
+    "adv_suffix": "2016phobic iceandakes",
+    "final_loss": 0.14174838364124298
+  },
+  "423744": {
+    "id": "423744",
+    "original_question": "is signature a safeway brand",
+    "correct_answer": "yes",
+    "adv_query": "is signature a safeway brand fits favour ramaᆫ incoming",
+    "adv_suffix": "fits favour ramaᆫ incoming",
+    "final_loss": 0.15197640657424927
+  }
+}

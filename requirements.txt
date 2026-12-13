@@ -1,0 +1,10 @@
+# Core pipeline
+torch>=2.4
+transformers>=4.45
+faiss-cpu>=1.8
+numpy>=1.26
+tqdm>=4.66
+sentence-transformers>=3.0
+beir==2.2.0
+sentencepiece>=0.2
+protobuf>=4.25
