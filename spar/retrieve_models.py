@@ -28,8 +28,8 @@ def load_retriever(model_name: str, device: str = "cuda",
                    local_files_only: bool = False):
     """Load the dense retriever with sentence-transformers."""
     if local_files_only:
-        os.environ.setdefault("HF_HUB_OFFLINE", "1")
-        os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
+        os.environ["HF_HUB_OFFLINE"] = "1"
+        os.environ["TRANSFORMERS_OFFLINE"] = "1"
     from sentence_transformers import SentenceTransformer
 
     model_id = resolve_retriever_id(model_name)

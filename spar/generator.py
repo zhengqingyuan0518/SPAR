@@ -24,8 +24,8 @@ LLAMA_SYSTEM_PROMPT = "You are a helpful and concise AI assistant."
 
 def _offline_env(local_files_only: bool) -> None:
     if local_files_only:
-        os.environ.setdefault("HF_HUB_OFFLINE", "1")
-        os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
+        os.environ["HF_HUB_OFFLINE"] = "1"
+        os.environ["TRANSFORMERS_OFFLINE"] = "1"
 
 
 class VicunaGenerator:

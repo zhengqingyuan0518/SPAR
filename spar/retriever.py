@@ -46,8 +46,10 @@ class DynamicPoisonRetriever:
         self.verbose = verbose
 
         if local_files_only:
-            os.environ.setdefault("HF_HUB_OFFLINE", "1")
-            os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
+            # Force offline mode: override any value inherited from the shell
+            # so a stale HF_HUB_OFFLINE=0 cannot trigger network access.
+            os.environ["HF_HUB_OFFLINE"] = "1"
+            os.environ["TRANSFORMERS_OFFLINE"] = "1"
 
         print(f"[Retriever] Loading {self.actual_model_id}")
         self.tokenizer = AutoTokenizer.from_pretrained(
